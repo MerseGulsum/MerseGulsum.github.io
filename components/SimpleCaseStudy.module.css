@@ -206,8 +206,9 @@
   gap: var(--space-3);
   padding: 18px 0;
   border-bottom: 1px solid var(--line);
-  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
-  font-weight: var(--font-weight-bold);
+  font-size: clamp(1rem, 1.2vw, 1.1rem);
+  font-weight: 500;
+  line-height: 1.5;
 }
 
 .contributions span {
