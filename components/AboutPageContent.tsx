@@ -18,20 +18,6 @@ const aboutTags = ["//Product Design", "//Complex Workflows", "//B2B SaaS", "//A
 const experiences = [
   {
     number: "01",
-    company: "Provia",
-    role: "Founder & Product Designer",
-    date: "2026 – Present",
-    location: "Remote",
-    description: "AI-powered interview coach, designed end to end from concept to launch at proviacareer.com.",
-    points: [
-      "Designed the full experience for text, voice and video interview practice.",
-      "Designed a feedback experience that reviews each answer with the STAR method.",
-      "Prepared all screens and states in Figma and worked closely with the developer.",
-      "Planned the product roadmap and set feature priorities."
-    ]
-  },
-  {
-    number: "02",
     company: "Kepenk",
     role: "Product Designer (Freelance)",
     date: "2026 – Present",
@@ -45,7 +31,7 @@ const experiences = [
     ]
   },
   {
-    number: "03",
+    number: "02",
     company: "New Mind AI",
     role: "UI/UX Designer",
     date: "Nov 2022 – Apr 2026",
@@ -59,7 +45,7 @@ const experiences = [
     ]
   },
   {
-    number: "04",
+    number: "03",
     company: "Team Knock Knock",
     role: "Graphic Design Intern",
     date: "Jun 2022 – Nov 2022",
