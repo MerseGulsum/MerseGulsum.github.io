@@ -13,14 +13,22 @@
   left: var(--layout-gutter);
 }
 
-.eyebrow,
-.label {
+.eyebrow {
   margin: 0;
   color: var(--text-soft);
   font-size: var(--font-size-label);
   font-weight: var(--font-weight-heavy);
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+/* Section headings: Overview, Problem, Solution, What I did, Outcome, Designs */
+.label {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(1.25rem, 1.8vw, 24px);
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.2;
 }
 
 /* Header */
@@ -118,8 +126,8 @@
 
 .overview p {
   margin: 0;
-  font-size: clamp(1.15rem, 1.8vw, 1.6rem);
-  line-height: 1.45;
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  line-height: 1.55;
 }
 
 .overview p + p {
@@ -149,7 +157,7 @@
 
 .intro {
   margin: 0;
-  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  font-size: clamp(1.05rem, 1.3vw, 1.15rem);
   font-weight: var(--font-weight-bold);
   line-height: 1.4;
 }
