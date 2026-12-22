@@ -22,7 +22,7 @@ export const projects: Project[] = [
     shortDescription:
       "Provia Career is a digital career platform designed to help people discover opportunities, understand professional paths and take clearer steps toward their goals. The product brings career exploration, guidance and application-related experiences together within a structured and accessible interface.",
     externalUrl: "https://proviacareer.com",
-    isLive: true,
+    isLive: false,
     coverImage: "/projects/provia-career/cover.svg",
     gallery: ["/projects/provia-career/screen-01.svg", "/projects/provia-career/screen-02.svg"],
     imageAlt: "Abstract career platform interface with profile cards and pathway modules.",

@@ -45,7 +45,6 @@ export const simpleCases: Record<string, SimpleCase> = {
       { label: "Platform", value: "Web & Mobile" },
       { label: "Tools", value: "Figma, Photoshop, Claude, ChatGPT" }
     ],
-    liveUrl: "https://proviacareer.com",
     hero: {
       src: "/projects/case/provia-hero.webp",
       alt: "Provia Career app on an iPhone floating above a glowing platform.",
