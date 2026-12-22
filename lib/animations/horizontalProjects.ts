@@ -11,7 +11,8 @@ export function createHorizontalProjects(
     const mm = gsap.matchMedia();
 
     mm.add("(min-width: 900px)", () => {
-      const distance = Math.max(0, track.scrollWidth - window.innerWidth + 96);
+      // Stop when the last card reaches the right edge (the track already has side padding)
+      const distance = Math.max(0, track.scrollWidth - window.innerWidth);
       // Only pin and slide when the cards don't fit on screen.
       if (distance > 120) gsap.to(track, {
         x: -distance,
